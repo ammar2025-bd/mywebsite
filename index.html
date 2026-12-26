@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ammar Ibnu Shamim — Academic & Research Portfolio</title>
+  <meta name="description" content="Academic & Research Portfolio of Ammar Ibnu Shamim — Aspiring Researcher, Olympiad Achiever, and Science & Technology Enthusiast from Bangladesh." />
+  <meta name="author" content="Ammar Ibnu Shamim" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Ammar Ibnu Shamim — Academic & Research Portfolio" />
+  <meta property="og:description" content="Exploring Science, Technology & Innovation. Mathematics, Physics, Computer Science, and Artificial Intelligence." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            midnight: '#07111F',
+            navy: '#0D1B2A',
+            surface: '#0F2136',
+            accent: {
+              blue: '#3B82F6',
+              emerald: '#10B981',
+            },
+            ink: {
+              primary: '#F8FAFC',
+              secondary: '#94A3B8',
+              muted: '#64748B',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #07111F;
+      color: #F8FAFC;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle architectural grid overlay */
+    .grid-bg {
+      background-size: 64px 64px;
+      background-image:
+        linear-gradient(to right, rgba(248, 250, 252, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(248, 250, 252, 0.03) 1px, transparent 1px);
+    }
+
+    /* Atmospheric ambient radial light (restrained, Linear/Vercel style) */
+    .hero-glow {
+      background:
+        radial-gradient(circle at 20% 25%, rgba(59, 130, 246, 0.14), transparent 48%),
+        radial-gradient(circle at 82% 70%, rgba(16, 185, 129, 0.08), transparent 44%);
+    }
+
+    /* Subtle glass surface */
+    .glass-card {
+      background: rgba(13, 27, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(59, 130, 246, 0.38);
+      background: rgba(15, 33, 54, 0.8);
+      transform: translateY(-2px);
+    }
+
+    /* Scroll reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07111F;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-midnight text-ink-primary selection:bg-accent-blue/30 selection:text-white">
+
+  <!-- =================================================================
+       NAVIGATION BAR
+       ================================================================= -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 md:h-20 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#hero" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded-lg px-1">
+        <span class="w-8 h-8 rounded-lg bg-navy border border-slate-700/80 flex items-center justify-center font-mono text-xs font-medium text-accent-blue group-hover:border-accent-blue/60 transition-colors">
+          AS
+        </span>
+        <div class="hidden sm:block">
+          <p class="text-sm font-semibold tracking-tight text-ink-primary leading-none">Ammar Ibnu Shamim</p>
+          <p class="text-[11px] font-mono text-ink-muted mt-0.5 leading-none">Academic Portfolio</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
+        <a href="#about" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">About</a>
+        <a href="#interests" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Interests</a>
+        <a href="#achievements" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Achievements</a>
+        <a href="#research" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Research</a>
+        <a href="#projects" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Projects</a>
+        <a href="#journey" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Journey</a>
+        <a href="#certificates" class="px-3.5 py-2 text-sm text-ink-secondary hover:text-ink-primary transition-colors rounded-lg">Certificates</a>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-lg bg-slate-100 text-midnight hover:bg-white transition-colors">
+          Contact
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+        </a>
+        <button id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-lg bg-navy/80 border border-slate-700/70 text-ink-secondary hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-midnight/95 backdrop-blur-xl border-b border-slate-800/80 px-5 pb-6 pt-2">
+      <nav class="flex flex-col space-y-1">
+        <a href="#about" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">About</a>
+        <a href="#interests" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Academic Interests</a>
+        <a href="#achievements" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Achievements & Olympiads</a>
+        <a href="#research" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Research & Publications</a>
+        <a href="#projects" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Projects & GitHub</a>
+        <a href="#journey" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Academic Journey</a>
+        <a href="#certificates" class="mobile-link px-3 py-2.5 text-sm text-ink-secondary hover:text-white hover:bg-navy/60 rounded-lg">Certificates</a>
+        <a href="#contact" class="mobile-link mt-2 px-3 py-2.5 text-sm font-medium text-center text-midnight bg-slate-100 rounded-lg">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================
+         HERO SECTION
+         ================================================================= -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden grid-bg hero-glow">
+      <!-- Subtle Scientific Network Canvas -->
+      <canvas id="network-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-45" aria-hidden="true"></canvas>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Hero Text Content -->
+          <div class="lg:col-span-7 space-y-7">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy/80 border border-slate-700/70 text-xs font-mono text-ink-secondary">
+              <span class="w-2 h-2 rounded-full bg-accent-emerald animate-pulse"></span>
+              <span>Aspiring Researcher &bull; Bangladesh</span>
+            </div>
+
+            <div class="space-y-4">
+              <p class="text-sm sm:text-base font-medium text-accent-blue tracking-wide uppercase font-mono">
+                Ammar Ibnu Shamim
+              </p>
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08] text-ink-primary">
+                Exploring the Frontiers of Science &amp; Technology.
+              </h1>
+              <p class="text-base sm:text-lg text-ink-secondary max-w-2xl leading-relaxed font-normal">
+                An aspiring researcher with interests in mathematics, physics, computer science, and artificial intelligence. Driven by curiosity, scientific exploration, and the pursuit of meaningful innovation.
+              </p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#journey" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-accent-blue hover:bg-blue-500 text-white text-sm font-medium transition-all shadow-lg shadow-blue-950/40">
+                Explore My Journey
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <button id="view-cv-btn" type="button" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-navy/80 hover:bg-surface border border-slate-700/80 hover:border-slate-500 text-ink-primary text-sm font-medium transition-all">
+                <svg class="w-4 h-4 text-accent-emerald" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                View Academic CV
+              </button>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex flex-wrap items-center gap-5 pt-4 border-t border-slate-800/70">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-xs font-mono text-ink-secondary hover:text-white transition-colors" aria-label="GitHub">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                GitHub
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-xs font-mono text-ink-secondary hover:text-white transition-colors" aria-label="LinkedIn">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-xs font-mono text-ink-secondary hover:text-white transition-colors" aria-label="Google Scholar">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                Google Scholar
+              </a>
+              <a href="mailto:ammar@example.com" class="flex items-center gap-2 text-xs font-mono text-ink-secondary hover:text-white transition-colors" aria-label="Email">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Email
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Portrait Card -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm">
+              <!-- Outer hairline frame -->
+              <div class="p-3 rounded-2xl bg-navy/70 border border-slate-700/60 backdrop-blur-md">
+                <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-midnight border border-slate-800/90 flex items-center justify-center group">
+                  <!-- Portrait Placeholder (Replace src with your own photo URL) -->
+                  <img
+                    src="https://placehold.co/640x800/0D1B2A/94A3B8?text=Portrait+Placeholder%0AReplace+with+Your+Photo"
+                    alt="Portrait of Ammar Ibnu Shamim"
+                    class="w-full h-full object-cover opacity-90 group-hover:scale-[1.02] transition-transform duration-500"
+                    onerror="this.src='https://placehold.co/640x800/0D1B2A/F8FAFC?text=AS'"
+                  />
+                  <!-- Subtle bottom metadata scrim -->
+                  <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-midnight via-midnight/85 to-transparent">
+                    <p class="text-xs font-mono text-accent-emerald">ID &bull; RESEARCHER_PROFILE</p>
+                    <p class="text-sm font-medium text-ink-primary mt-0.5">Olympiad Achiever &amp; Tech Enthusiast</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Subtle coordinate caption -->
+              <div class="mt-3 flex items-center justify-between px-1 text-[11px] font-mono text-ink-muted">
+                <span>23.8103&deg; N, 90.4125&deg; E</span>
+                <span>DHAKA, BANGLADESH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ABOUT ME SECTION
+         ================================================================= -->
+    <section id="about" class="py-24 sm:py-32 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          <div class="lg:col-span-4 reveal">
+            <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">01 / About Me</p>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary leading-tight">
+              Driven by curiosity, rigor, and first-principles thinking.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8 space-y-6 text-ink-secondary leading-relaxed reveal">
+            <p class="text-base sm:text-lg text-ink-primary/90 font-normal">
+              I am <span class="text-white font-medium">Ammar Ibnu Shamim</span>, an aspiring researcher and science &amp; technology enthusiast from Bangladesh. My academic focus sits at the intersection of theoretical reasoning and computational problem-solving.
+            </p>
+            <p>
+              Whether exploring mathematical structures, modeling physical phenomena, or building software and machine learning prototypes, I value clarity, intellectual honesty, and disciplined experimentation. I am actively preparing for higher academic research and international scientific collaboration.
+            </p>
+            <p>
+              This portfolio serves as a living archive of my academic journey, ongoing studies, technical projects, and verified recognitions. Where specific details are not yet published, clear placeholders are provided and updated as milestones are completed.
+            </p>
+
+            <!-- Key Focus Metrics / Pillars (no fabricated numbers) -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6">
+              <div class="glass-card rounded-xl p-5">
+                <p class="text-xs font-mono text-ink-muted uppercase">Focus</p>
+                <p class="text-base font-medium text-ink-primary mt-1.5">Fundamental Sciences &amp; AI</p>
+              </div>
+              <div class="glass-card rounded-xl p-5">
+                <p class="text-xs font-mono text-ink-muted uppercase">Location</p>
+                <p class="text-base font-medium text-ink-primary mt-1.5">Dhaka, Bangladesh</p>
+              </div>
+              <div class="glass-card rounded-xl p-5">
+                <p class="text-xs font-mono text-ink-muted uppercase">Goal</p>
+                <p class="text-base font-medium text-ink-primary mt-1.5">International Research</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACADEMIC INTERESTS SECTION
+         ================================================================= -->
+    <section id="interests" class="py-24 sm:py-32 bg-navy/35 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-14 reveal">
+          <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">02 / Academic Interests</p>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+            Core Disciplines &amp; Inquiry
+          </h2>
+          <p class="text-ink-secondary mt-3">
+            Five interconnected domains that guide my reading, problem-solving, and independent exploration.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+          <!-- Mathematics -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-accent-blue/10 border border-accent-blue/25 flex items-center justify-center text-accent-blue mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.745 3A23.933 23.933 0 003 12c0 3.183.62 6.22 1.745 9M19.255 3A23.933 23.933 0 0121 12c0 3.183-.62 6.22-1.745 9m-10.5-10.5h7m-3.5-3.5v7"/></svg>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-primary">Mathematics</h3>
+              <p class="text-sm text-ink-secondary mt-2 leading-relaxed">
+                Pure and applied problem-solving, combinatorics, number theory, linear algebra, and calculus as the universal language of science.
+              </p>
+            </div>
+            <p class="text-xs font-mono text-ink-muted mt-5">Proof &bull; Structure &bull; Optimization</p>
+          </div>
+
+          <!-- Physics -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-accent-emerald/10 border border-accent-emerald/25 flex items-center justify-center text-accent-emerald mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-30 12 12)"/></svg>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-primary">Physics</h3>
+              <p class="text-sm text-ink-secondary mt-2 leading-relaxed">
+                Classical mechanics, electromagnetism, thermodynamics, and conceptual introductions to modern and computational physics.
+              </p>
+            </div>
+            <p class="text-xs font-mono text-ink-muted mt-5">Modeling &bull; Mechanics &bull; Simulation</p>
+          </div>
+
+          <!-- Computer Science -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-accent-blue/10 border border-accent-blue/25 flex items-center justify-center text-accent-blue mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-primary">Computer Science</h3>
+              <p class="text-sm text-ink-secondary mt-2 leading-relaxed">
+                Algorithms, data structures, competitive programming, systems thinking, and clean software engineering practices.
+              </p>
+            </div>
+            <p class="text-xs font-mono text-ink-muted mt-5">Algorithms &bull; Systems &bull; Code</p>
+          </div>
+
+          <!-- Artificial Intelligence -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-accent-emerald/10 border border-accent-emerald/25 flex items-center justify-center text-accent-emerald mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-primary">Artificial Intelligence</h3>
+              <p class="text-sm text-ink-secondary mt-2 leading-relaxed">
+                Machine learning fundamentals, neural networks, data-driven scientific discovery, and responsible AI applications.
+              </p>
+            </div>
+            <p class="text-xs font-mono text-ink-muted mt-5">ML &bull; Neural Nets &bull; Reasoning</p>
+          </div>
+
+          <!-- Scientific Research -->
+          <div class="glass-card rounded-2xl p-6 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-slate-700/40 border border-slate-600/40 flex items-center justify-center text-ink-primary mb-5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-primary">Scientific Research</h3>
+              <p class="text-sm text-ink-secondary mt-2 leading-relaxed max-w-2xl">
+                Reading primary literature, formulating testable hypotheses, documenting reproducible experiments, and communicating technical ideas through clear academic writing.
+              </p>
+            </div>
+            <p class="text-xs font-mono text-ink-muted mt-5">Literature Review &bull; Hypothesis &bull; Reproducibility</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACHIEVEMENTS & OLYMPIADS SECTION
+         ================================================================= -->
+    <section id="achievements" class="py-24 sm:py-32 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">03 / Achievements &amp; Olympiads</p>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+              Competitions &amp; Recognitions
+            </h2>
+            <p class="text-ink-secondary mt-2 max-w-xl">
+              Placeholder entries structured for verified national and international Olympiad medals, honors, and awards.
+            </p>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter achievements">
+            <button class="ach-filter px-3.5 py-1.5 text-xs font-mono rounded-lg bg-accent-blue text-white transition-colors" data-filter="all">All</button>
+            <button class="ach-filter px-3.5 py-1.5 text-xs font-mono rounded-lg bg-navy border border-slate-700/70 text-ink-secondary hover:text-white transition-colors" data-filter="National">National</button>
+            <button class="ach-filter px-3.5 py-1.5 text-xs font-mono rounded-lg bg-navy border border-slate-700/70 text-ink-secondary hover:text-white transition-colors" data-filter="International">International</button>
+          </div>
+        </div>
+
+        <div id="achievements-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         RESEARCH & PUBLICATIONS SECTION
+         ================================================================= -->
+    <section id="research" class="py-24 sm:py-32 bg-navy/35 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">04 / Research &amp; Publications</p>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+            Papers, Essays &amp; Ongoing Inquiry
+          </h2>
+          <p class="text-ink-secondary mt-3">
+            A dedicated section for peer-reviewed papers, preprints, technical essays, and active research directions with DOI links when published.
+          </p>
+        </div>
+
+        <div id="research-list" class="space-y-4 reveal">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         PROJECTS & GITHUB SECTION
+         ================================================================= -->
+    <section id="projects" class="py-24 sm:py-32 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">05 / Projects &amp; GitHub</p>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+              Technical Implementations
+            </h2>
+            <p class="text-ink-secondary mt-2 max-w-xl">
+              Selected software, simulation, and machine learning project templates ready to link to your GitHub repositories.
+            </p>
+          </div>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono text-accent-blue hover:text-blue-400 transition-colors">
+            View GitHub Profile
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACADEMIC JOURNEY TIMELINE
+         ================================================================= -->
+    <section id="journey" class="py-24 sm:py-32 bg-navy/35 border-t border-slate-800/70">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="mb-14 reveal">
+          <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">06 / Academic Journey</p>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+            Educational Timeline &amp; Future Goals
+          </h2>
+        </div>
+
+        <div id="journey-timeline" class="relative border-l border-slate-700/70 pl-6 sm:pl-10 space-y-10 reveal">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CERTIFICATES SECTION
+         ================================================================= -->
+    <section id="certificates" class="py-24 sm:py-32 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs font-mono uppercase tracking-widest text-accent-blue mb-3">07 / Certificates</p>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+            Academic Credentials Gallery
+          </h2>
+          <p class="text-ink-secondary mt-3">
+            Organized repository for verified course completions, workshop participations, and Olympiad certificates.
+          </p>
+        </div>
+
+        <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
+          <!-- Populated cleanly via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CONTACT SECTION
+         ================================================================= -->
+    <section id="contact" class="py-24 sm:py-32 bg-navy/35 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal">
+          <div class="lg:col-span-7 space-y-5">
+            <p class="text-xs font-mono uppercase tracking-widest text-accent-emerald">08 / Contact</p>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-primary">
+              Let’s connect for academic &amp; research collaboration.
+            </h2>
+            <p class="text-ink-secondary max-w-xl leading-relaxed">
+              Open to discussions with professors, mentors, university admissions teams, Olympiad communities, and fellow science enthusiasts.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="mailto:ammar@example.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-accent-blue hover:bg-blue-500 text-white text-sm font-medium transition-colors">
+                Send an Email
+              </a>
+              <button id="copy-email-btn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-midnight border border-slate-700/80 hover:border-slate-500 text-sm text-ink-secondary hover:text-white transition-colors">
+                <span id="copy-email-text">Copy Address</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-4 lg:border-l lg:border-slate-800 lg:pl-10">
+            <div>
+              <p class="text-xs font-mono text-ink-muted uppercase">Email (Placeholder)</p>
+              <p class="text-sm text-ink-primary font-mono mt-1">ammar@example.com</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono text-ink-muted uppercase">Location</p>
+              <p class="text-sm text-ink-primary mt-1">Dhaka, Bangladesh</p>
+            </div>
+            <div>
+              <p class="text-xs font-mono text-ink-muted uppercase mb-2">Academic Profiles</p>
+              <div class="flex flex-wrap gap-3 text-xs font-mono">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-midnight border border-slate-700/70 text-ink-secondary hover:text-white transition-colors">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-midnight border border-slate-700/70 text-ink-secondary hover:text-white transition-colors">LinkedIn</a>
+                <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-midnight border border-slate-700/70 text-ink-secondary hover:text-white transition-colors">Google Scholar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================================================================
+       FOOTER
+       ================================================================= -->
+  <footer class="border-t border-slate-800/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-muted font-mono">
+      <p>&copy; <span id="year"></span> Ammar Ibnu Shamim. All rights reserved.</p>
+      <p>Exploring Science, Technology &amp; Innovation.</p>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       CV MODAL (Custom Accessible Dialog)
+       ================================================================= -->
+  <div id="cv-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="bg-navy border border-slate-700/80 rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-xs font-mono text-accent-blue uppercase">Curriculum Vitae</p>
+          <h3 id="cv-modal-title" class="text-xl font-semibold text-ink-primary mt-1">Academic CV Placeholder</h3>
+        </div>
+        <button id="close-cv-modal" aria-label="Close modal" class="p-1.5 rounded-lg text-ink-secondary hover:text-white hover:bg-midnight transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="text-sm text-ink-secondary mt-4 leading-relaxed">
+        No PDF CV file is linked yet. To add your academic CV on GitHub Pages, place your <code class="font-mono text-xs text-ink-primary bg-midnight px-1.5 py-0.5 rounded">CV.pdf</code> file in the repository root and update this button link.
+      </p>
+      <div class="mt-6 flex justify-end">
+        <button id="cv-modal-ok" type="button" class="px-4 py-2 rounded-lg bg-accent-blue hover:bg-blue-500 text-white text-sm font-medium transition-colors">
+          Understood
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       EASY-TO-UPDATE DATA & INTERACTIVITY SCRIPT
+       ================================================================= -->
+  <script>
+    /**
+     * PORTFOLIO DATA
+     * Replace placeholders below with your verified achievements, papers,
+     * projects, educational milestones, and certificates.
+     */
+    const PORTFOLIO_DATA = {
+      email: "ammar@example.com",
+
+      achievements: [
+        {
+          category: "National",
+          date: "[Year]",
+          title: "[Competition / Olympiad Name]",
+          award: "[Medal / Honor / Award]",
+          description: "Replace with a brief, verified description of the national competition, category, and recognition."
+        },
+        {
+          category: "International",
+          date: "[Year]",
+          title: "[International Olympiad / Event]",
+          award: "[Award / Recognition]",
+          description: "Replace with verified details of international participation, selection stage, or distinction."
+        },
+        {
+          category: "National",
+          date: "[Year]",
+          title: "[Science Fair / Academic Award]",
+          award: "[Placement / Distinction]",
+          description: "Replace with details regarding a science fair, mathematics contest, or research symposium award."
+        }
+      ],
+
+      research: [
+        {
+          status: "Ongoing Interest",
+          date: "[Year]",
+          title: "[Research Paper / Essay Title Placeholder]",
+          abstract: "Add a concise abstract summarizing your research question, methodology, and findings or ongoing literature review.",
+          doi: "DOI: [Pending / Add DOI URL]",
+          link: "#"
+        },
+        {
+          status: "Planned",
+          date: "[Year]",
+          title: "[Preprint or Technical Report Placeholder]",
+          abstract: "Dedicated slot for future academic writing, computational experiments, or interdisciplinary essays.",
+          doi: "DOI: [Pending / Add DOI URL]",
+          link: "#"
+        }
+      ],
+
+      projects: [
+        {
+          tag: "AI / ML",
+          title: "[Project Title Placeholder]",
+          description: "Brief summary of the problem solved, dataset or model explored, and key technical takeaway.",
+          stack: ["Python", "PyTorch"],
+          github: "https://github.com/"
+        },
+        {
+          tag: "Physics Simulation",
+          title: "[Simulation Title Placeholder]",
+          description: "Interactive numerical or visual model exploring classical mechanics, waves, or dynamical systems.",
+          stack: ["JavaScript", "Canvas"],
+          github: "https://github.com/"
+        },
+        {
+          tag: "Algorithms",
+          title: "[Competitive Programming Archive]",
+          description: "Organized collection of algorithmic implementations, data structures, and problem-solving notes.",
+          stack: ["C++", "Python"],
+          github: "https://github.com/"
+        }
+      ],
+
+      journey: [
+        {
+          period: "[Present — Year]",
+          title: "[Current Institution / Academic Level]",
+          location: "Bangladesh",
+          description: "Placeholder for current school or college details, core science subjects, and active Olympiad preparation."
+        },
+        {
+          period: "[Year]",
+          title: "[Previous Academic Milestone]",
+          location: "Bangladesh",
+          description: "Placeholder for previous educational stage, foundational awards, or early scientific initiatives."
+        },
+        {
+          period: "Future Goal",
+          title: "Undergraduate Studies & Scientific Research",
+          location: "International",
+          description: "Pursuing rigorous training in mathematics, physics, computer science, and artificial intelligence with a focus on original research."
+        }
+      ],
+
+      certificates: [
+        {
+          issuer: "[Issuing Organization]",
+          date: "[Month Year]",
+          title: "[Certificate Title Placeholder]",
+          id: "Credential ID: [Placeholder]"
+        },
+        {
+          issuer: "[University / Platform]",
+          date: "[Month Year]",
+          title: "[Course / Workshop Certificate]",
+          id: "Credential ID: [Placeholder]"
+        },
+        {
+          issuer: "[Olympiad Committee]",
+          date: "[Month Year]",
+          title: "[Participation / Merit Certificate]",
+          id: "Credential ID: [Placeholder]"
+        }
+      ]
+    };
+
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Render Achievements
+    const achievementsGrid = document.getElementById("achievements-grid");
+    function renderAchievements(filter = "all") {
+      const items = filter === "all"
+        ? PORTFOLIO_DATA.achievements
+        : PORTFOLIO_DATA.achievements.filter(a => a.category === filter);
+
+      achievementsGrid.innerHTML = items.map(item => `
+        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-2.5 py-1 text-[11px] font-mono rounded-md ${item.category === 'International' ? 'bg-accent-emerald/10 text-accent-emerald border border-accent-emerald/25' : 'bg-accent-blue/10 text-accent-blue border border-accent-blue/25'}">
+                ${item.category}
+              </span>
+              <span class="text-xs font-mono text-ink-muted">${item.date}</span>
+            </div>
+            <h3 class="text-base font-semibold text-ink-primary leading-snug">${item.title}</h3>
+            <p class="text-xs font-mono text-accent-emerald mt-1.5">${item.award}</p>
+            <p class="text-sm text-ink-secondary mt-3 leading-relaxed">${item.description}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+    renderAchievements();
+
+    // Achievement Filter Buttons
+    document.querySelectorAll(".ach-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".ach-filter").forEach(b => {
+          b.className = "ach-filter px-3.5 py-1.5 text-xs font-mono rounded-lg bg-navy border border-slate-700/70 text-ink-secondary hover:text-white transition-colors";
+        });
+        btn.className = "ach-filter px-3.5 py-1.5 text-xs font-mono rounded-lg bg-accent-blue text-white transition-colors";
+        renderAchievements(btn.dataset.filter);
+      });
+    });
+
+    // Render Research & Publications
+    document.getElementById("research-list").innerHTML = PORTFOLIO_DATA.research.map(item => `
+      <article class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col md:flex-row md:items-start justify-between gap-6">
+        <div class="space-y-2.5 max-w-3xl">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
+            <span class="px-2.5 py-0.5 rounded bg-midnight border border-slate-700/80 text-accent-blue">${item.status}</span>
+            <span class="text-ink-muted">${item.date}</span>
+            <span class="text-ink-muted">${item.doi}</span>
+          </div>
+          <h3 class="text-lg font-semibold text-ink-primary">${item.title}</h3>
+          <p class="text-sm text-ink-secondary leading-relaxed">${item.abstract}</p>
+        </div>
+        <a href="${item.link}" class="shrink-0 inline-flex items-center gap-1.5 text-xs font-mono text-ink-secondary hover:text-white border border-slate-700/80 hover:border-slate-500 rounded-lg px-4 py-2 transition-colors self-start">
+          Details
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </a>
+      </article>
+    `).join("");
+
+    // Render Projects
+    document.getElementById("projects-grid").innerHTML = PORTFOLIO_DATA.projects.map(project => `
+      <article class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-4">
+            <span class="text-xs font-mono text-accent-emerald">${project.tag}</span>
+            <a href="${project.github}" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for ${project.title}" class="text-ink-muted hover:text-white transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+          <h3 class="text-base font-semibold text-ink-primary">${project.title}</h3>
+          <p class="text-sm text-ink-secondary mt-2 leading-relaxed">${project.description}</p>
+        </div>
+        <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-800/70">
+          ${project.stack.map(tech => `<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-midnight text-ink-muted border border-slate-800">${tech}</span>`).join("")}
+        </div>
+      </article>
+    `).join("");
+
+    // Render Journey Timeline
+    document.getElementById("journey-timeline").innerHTML = PORTFOLIO_DATA.journey.map(step => `
+      <div class="relative">
+        <span class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-3 h-3 rounded-full bg-accent-blue border-2 border-midnight"></span>
+        <p class="text-xs font-mono text-accent-emerald">${step.period} &bull; ${step.location}</p>
+        <h3 class="text-lg font-semibold text-ink-primary mt-1">${step.title}</h3>
+        <p class="text-sm text-ink-secondary mt-2 leading-relaxed max-w-2xl">${step.description}</p>
+      </div>
+    `).join("");
+
+    // Render Certificates
+    document.getElementById("certificates-grid").innerHTML = PORTFOLIO_DATA.certificates.map(cert => `
+      <div class="glass-card rounded-2xl p-6">
+        <div class="flex items-center justify-between text-xs font-mono text-ink-muted mb-3">
+          <span>${cert.issuer}</span>
+          <span>${cert.date}</span>
+        </div>
+        <h3 class="text-base font-medium text-ink-primary">${cert.title}</h3>
+        <p class="text-xs font-mono text-ink-muted mt-3 pt-3 border-t border-slate-800/70">${cert.id}</p>
+      </div>
+    `).join("");
+
+    // Navbar scroll backdrop
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 24) {
+        navbar.classList.add("bg-midnight/85", "backdrop-blur-md", "border-slate-800/70");
+        navbar.classList.remove("border-transparent");
+      } else {
+        navbar.classList.remove("bg-midnight/85", "backdrop-blur-md", "border-slate-800/70");
+        navbar.classList.add("border-transparent");
+      }
+    });
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const openIcon = document.getElementById("menu-icon-open");
+    const closeIcon = document.getElementById("menu-icon-close");
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden", !isHidden);
+      openIcon.classList.toggle("hidden", isHidden);
+      closeIcon.classList.toggle("hidden", !isHidden);
+      mobileBtn.setAttribute("aria-expanded", String(isHidden));
+    }
+    mobileBtn.addEventListener("click", toggleMobileMenu);
+    document.querySelectorAll(".mobile-link").forEach(link => {
+      link.addEventListener("click", () => {
+        if (!mobileMenu.classList.contains("hidden")) toggleMobileMenu();
+      });
+    });
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    // CV Modal Logic
+    const cvModal = document.getElementById("cv-modal");
+    const openCv = () => {
+      cvModal.classList.remove("hidden");
+      cvModal.classList.add("flex");
+    };
+    const closeCv = () => {
+      cvModal.classList.add("hidden");
+      cvModal.classList.remove("flex");
+    };
+    document.getElementById("view-cv-btn").addEventListener("click", openCv);
+    document.getElementById("close-cv-modal").addEventListener("click", closeCv);
+    document.getElementById("cv-modal-ok").addEventListener("click", closeCv);
+    cvModal.addEventListener("click", (e) => {
+      if (e.target === cvModal) closeCv();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !cvModal.classList.contains("hidden")) closeCv();
+    });
+
+    // Copy Email Button (iframe-safe execCommand fallback)
+    document.getElementById("copy-email-btn").addEventListener("click", () => {
+      const temp = document.createElement("textarea");
+      temp.value = PORTFOLIO_DATA.email;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand("copy");
+        const label = document.getElementById("copy-email-text");
+        label.textContent = "Copied!";
+        setTimeout(() => { label.textContent = "Copy Address"; }, 2000);
+      } catch (err) {
+        // Silent fallback
+      }
+      document.body.removeChild(temp);
+    });
+
+    // Subtle Scientific Node Network Canvas
+    (function initNetwork() {
+      const canvas = document.getElementById("network-canvas");
+      const ctx = canvas.getContext("2d");
+      let width, height, nodes = [];
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function resize() {
+        width = canvas.width = canvas.offsetWidth;
+        height = canvas.height = canvas.offsetHeight;
+        const count = Math.min(48, Math.floor((width * height) / 26000));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.25,
+          vy: (Math.random() - 0.5) * 0.25,
+          r: Math.random() * 1.4 + 0.8
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          if (!prefersReduced) {
+            a.x += a.vx;
+            a.y += a.vy;
+            if (a.x < 0 || a.x > width) a.vx *= -1;
+            if (a.y < 0 || a.y > height) a.vy *= -1;
+          }
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(148, 163, 184, 0.55)";
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dist = Math.hypot(a.x - b.x, a.y - b.y);
+            if (dist < 145) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(59, 130, 246, ${(1 - dist / 145) * 0.22})`;
+              ctx.lineWidth = 0.7;
+              ctx.stroke();
+            }
+          }
+        }
+        if (!prefersReduced) requestAnimationFrame(draw);
+      }
+
+      window.addEventListener("resize", resize);
+      window.addEventListener("load", () => {
+        resize();
+        draw();
+      });
+    })();
+  </script>
+</body>
+</html>
